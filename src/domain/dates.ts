@@ -59,3 +59,8 @@ export function dateCourte(iso: string): string {
 export function nomDuJour(iso: string): string {
   return JOURS[versDate(iso).getUTCDay()];
 }
+
+/** « Lundi 21 décembre » : majuscule au premier mot seulement. */
+export function majuscule(texte: string): string {
+  return texte.charAt(0).toUpperCase() + texte.slice(1);
+}

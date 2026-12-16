@@ -15,6 +15,8 @@ export type RepasEnregistre = {
   origineKcal: OrigineKcal;
   recetteCle: string | null;
   portion: number | null;
+  /** nombre de portions de la recette liée, pour afficher « 1/2 » */
+  portionsRecette: number | null;
   statut: StatutRepas;
 };
 
@@ -35,6 +37,7 @@ export type RecetteEnregistree = {
 type LigneRepas = {
   id: number; date: string; creneau: Creneau; type: TypeRepas; libelle: string; kcal: number;
   origine_kcal: OrigineKcal; recette_cle: string | null; portion: number | null; statut: StatutRepas;
+  portions_recette: number | null;
 };
 
 type LigneRecette = {
@@ -44,7 +47,7 @@ type LigneRecette = {
 
 const versRepas = (l: LigneRepas): RepasEnregistre => ({
   id: l.id, date: l.date, creneau: l.creneau, type: l.type, libelle: l.libelle, kcal: l.kcal,
-  origineKcal: l.origine_kcal, recetteCle: l.recette_cle, portion: l.portion, statut: l.statut,
+  origineKcal: l.origine_kcal, recetteCle: l.recette_cle, portion: l.portion, portionsRecette: l.portions_recette, statut: l.statut,
 });
 
 const versRecette = (l: LigneRecette): RecetteEnregistree => ({
@@ -110,7 +113,8 @@ export async function importerSemaine(bdd: Bdd, s: SemaineImport, maintenant = n
 /** Repas de la période, sans les repas supprimés, dans l'ordre de la journée. */
 export async function repasEntre(bdd: Bdd, debut: string, fin: string): Promise<RepasEnregistre[]> {
   const lignes = await bdd.getAllAsync<LigneRepas>(
-    `SELECT * FROM repas WHERE date BETWEEN ? AND ? AND statut != 'supprime' ORDER BY date, ${ORDRE_CRENEAU}`, debut, fin);
+    `SELECT repas.*, recettes.portions AS portions_recette FROM repas LEFT JOIN recettes ON recettes.cle = repas.recette_cle
+     WHERE date BETWEEN ? AND ? AND statut != 'supprime' ORDER BY date, ${ORDRE_CRENEAU}`, debut, fin);
   return lignes.map(versRepas);
 }
 

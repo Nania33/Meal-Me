@@ -37,6 +37,7 @@ it('CA1.2 : importe les repas aux bonnes dates, avec les totaux du carnet', asyn
   expect(parJour).toEqual([1325, 1388, 1390, 1649, 1965, 1639, 1639]);
   expect(repas.filter((m) => m.date === '2026-12-21').map((m) => m.creneau)).toEqual(['petit_dejeuner', 'midi', 'collation', 'soir']);
   expect(repas.find((m) => m.type === 'restaurant')?.origineKcal).toBe('forfait');
+  expect(repas.find((m) => m.date === '2026-12-24' && m.creneau === 'midi')).toMatchObject({ portion: 1, portionsRecette: 1 });
 });
 
 it('CA1.3 : une erreur pendant l\'enregistrement ne laisse aucune trace', async () => {
