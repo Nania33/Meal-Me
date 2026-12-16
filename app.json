@@ -42,6 +42,20 @@
     },
     "runtimeVersion": {
       "policy": "appVersion"
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "36f95d3c-99cc-479d-beff-3914c074a817"
+      }
+    },
+    "owner": "nania33127",
+    "updates": {
+      "url": "https://u.expo.dev/36f95d3c-99cc-479d-beff-3914c074a817"
     }
   }
 }
