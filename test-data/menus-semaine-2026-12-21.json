@@ -1,0 +1,495 @@
+{
+  "version": 1,
+  "debut": "2026-12-21",
+  "fin": "2026-12-27",
+  "recettes": [
+    {
+      "id": "poulet-paprika-butternut",
+      "nom": "Poulet au paprika, butternut rôtie et boulgour",
+      "portions": 2,
+      "temps_min": 25,
+      "kcal_portion": 531,
+      "ingredients": [
+        {
+          "nom": "Filet de poulet",
+          "quantite": 260,
+          "unite": "g"
+        },
+        {
+          "nom": "Butternut (chair)",
+          "quantite": 400,
+          "unite": "g"
+        },
+        {
+          "nom": "Boulgour",
+          "quantite": 130,
+          "unite": "g"
+        },
+        {
+          "nom": "Huile d'olive",
+          "quantite": 15,
+          "unite": "g"
+        },
+        {
+          "nom": "Paprika",
+          "quantite": 2,
+          "unite": "c. à café"
+        },
+        {
+          "nom": "Ail",
+          "quantite": 1,
+          "unite": "gousse"
+        },
+        {
+          "nom": "Sel, poivre",
+          "quantite": 1,
+          "unite": "pincée"
+        }
+      ],
+      "etapes": [
+        "Préchauffer le four à 220 °C. Couper la butternut épluchée en cubes de 2 cm.",
+        "Mélanger les cubes avec la moitié de l'huile, 1 c. à café de paprika, sel et poivre ; enfourner 20 min sur une plaque.",
+        "Pendant ce temps, cuire le boulgour 10 à 12 min dans 2 fois son volume d'eau salée.",
+        "Couper le poulet en lanières, l'enrober du reste de paprika et de l'ail haché.",
+        "Le saisir 6 à 8 min à la poêle dans le reste de l'huile, jusqu'à ce qu'il soit bien cuit.",
+        "Répartir boulgour, butternut et poulet dans deux boîtes."
+      ],
+      "conservation": "3 jours au réfrigérateur. Réchauffer 2 min au micro-ondes, couvercle entrouvert."
+    },
+    {
+      "id": "cabillaud-poireaux-ecrasee",
+      "nom": "Cabillaud, poireaux fondus et écrasée de pommes de terre",
+      "portions": 2,
+      "temps_min": 25,
+      "kcal_portion": 529,
+      "ingredients": [
+        {
+          "nom": "Dos de cabillaud",
+          "quantite": 340,
+          "unite": "g"
+        },
+        {
+          "nom": "Pommes de terre",
+          "quantite": 600,
+          "unite": "g"
+        },
+        {
+          "nom": "Poireau",
+          "quantite": 300,
+          "unite": "g"
+        },
+        {
+          "nom": "Huile d'olive",
+          "quantite": 25,
+          "unite": "g"
+        },
+        {
+          "nom": "Herbes de Provence",
+          "quantite": 1,
+          "unite": "c. à café"
+        },
+        {
+          "nom": "Sel, poivre",
+          "quantite": 1,
+          "unite": "pincée"
+        }
+      ],
+      "etapes": [
+        "Éplucher les pommes de terre, les couper en morceaux et les cuire 18 min dans l'eau bouillante salée.",
+        "Émincer les poireaux et les faire fondre 12 min à couvert avec 1 c. à soupe d'huile et 3 c. à soupe d'eau.",
+        "Cuire le cabillaud 4 min par face à la poêle avec 1 c. à café d'huile, sel, poivre et herbes.",
+        "Écraser les pommes de terre à la fourchette avec le reste de l'huile, saler et poivrer.",
+        "Répartir dans deux boîtes."
+      ],
+      "conservation": "2 jours au réfrigérateur (poisson). Réchauffer 1 min 30 au micro-ondes à puissance moyenne pour ne pas dessécher le poisson."
+    },
+    {
+      "id": "dahl-lentilles-butternut",
+      "nom": "Dahl de lentilles corail à la butternut et riz basmati",
+      "portions": 2,
+      "temps_min": 25,
+      "kcal_portion": 594,
+      "ingredients": [
+        {
+          "nom": "Lentilles corail",
+          "quantite": 120,
+          "unite": "g"
+        },
+        {
+          "nom": "Riz basmati",
+          "quantite": 70,
+          "unite": "g"
+        },
+        {
+          "nom": "Lait de coco allégé",
+          "quantite": 200,
+          "unite": "ml"
+        },
+        {
+          "nom": "Tomates concassées",
+          "quantite": 400,
+          "unite": "g"
+        },
+        {
+          "nom": "Butternut (chair)",
+          "quantite": 300,
+          "unite": "g"
+        },
+        {
+          "nom": "Oignon",
+          "quantite": 1,
+          "unite": "pièce"
+        },
+        {
+          "nom": "Huile d'olive",
+          "quantite": 5,
+          "unite": "g"
+        },
+        {
+          "nom": "Curry en poudre",
+          "quantite": 2,
+          "unite": "c. à café"
+        },
+        {
+          "nom": "Cumin",
+          "quantite": 1,
+          "unite": "c. à café"
+        },
+        {
+          "nom": "Gingembre en poudre",
+          "quantite": 1,
+          "unite": "c. à café"
+        },
+        {
+          "nom": "Ail",
+          "quantite": 1,
+          "unite": "gousse"
+        },
+        {
+          "nom": "Sel, poivre",
+          "quantite": 1,
+          "unite": "pincée"
+        }
+      ],
+      "etapes": [
+        "Émincer l'oignon et l'ail, couper la butternut en petits dés de 1 cm.",
+        "Faire revenir l'oignon 3 min dans l'huile, ajouter l'ail et les épices, remuer 1 min.",
+        "Ajouter la butternut, les lentilles rincées, les tomates, le lait de coco et 20 cl d'eau.",
+        "Laisser mijoter 18 min à couvert en remuant de temps en temps.",
+        "Pendant ce temps, cuire le riz 11 min dans l'eau bouillante salée.",
+        "Saler, poivrer et répartir dans deux boîtes."
+      ],
+      "conservation": "3 jours au réfrigérateur. Ajouter 1 c. à soupe d'eau avant de réchauffer 2 min au micro-ondes."
+    },
+    {
+      "id": "frittata-poireau-pommes-de-terre",
+      "nom": "Frittata poireau, pommes de terre et emmental",
+      "portions": 1,
+      "temps_min": 25,
+      "kcal_portion": 534,
+      "ingredients": [
+        {
+          "nom": "Œufs",
+          "quantite": 3,
+          "unite": "pièce"
+        },
+        {
+          "nom": "Pommes de terre",
+          "quantite": 180,
+          "unite": "g"
+        },
+        {
+          "nom": "Poireau",
+          "quantite": 150,
+          "unite": "g"
+        },
+        {
+          "nom": "Emmental râpé",
+          "quantite": 25,
+          "unite": "g"
+        },
+        {
+          "nom": "Huile d'olive",
+          "quantite": 5,
+          "unite": "g"
+        },
+        {
+          "nom": "Sel, poivre",
+          "quantite": 1,
+          "unite": "pincée"
+        }
+      ],
+      "etapes": [
+        "Couper les pommes de terre en fines rondelles et le poireau en rondelles.",
+        "Les cuire 12 min à couvert dans une petite poêle avec l'huile et 2 c. à soupe d'eau.",
+        "Battre les œufs avec l'emmental, du sel et du poivre.",
+        "Verser sur les légumes et cuire 8 min à feu doux, couvert, jusqu'à ce que le dessus soit pris.",
+        "Laisser tiédir avant de mettre en boîte."
+      ],
+      "conservation": "Préparer le mercredi soir. 2 jours au réfrigérateur. Se mange froide ou réchauffée 1 min au micro-ondes."
+    },
+    {
+      "id": "boeuf-saute-nouilles-brocoli",
+      "nom": "Bœuf sauté au brocoli, nouilles et œuf",
+      "portions": 2,
+      "temps_min": 20,
+      "kcal_portion": 524,
+      "ingredients": [
+        {
+          "nom": "Rumsteck",
+          "quantite": 200,
+          "unite": "g"
+        },
+        {
+          "nom": "Nouilles de blé",
+          "quantite": 100,
+          "unite": "g"
+        },
+        {
+          "nom": "Brocoli surgelé",
+          "quantite": 400,
+          "unite": "g"
+        },
+        {
+          "nom": "Œufs",
+          "quantite": 3,
+          "unite": "pièce"
+        },
+        {
+          "nom": "Huile d'olive",
+          "quantite": 10,
+          "unite": "g"
+        },
+        {
+          "nom": "Sauce soja",
+          "quantite": 30,
+          "unite": "ml"
+        },
+        {
+          "nom": "Ail",
+          "quantite": 1,
+          "unite": "gousse"
+        },
+        {
+          "nom": "Gingembre en poudre",
+          "quantite": 1,
+          "unite": "c. à café"
+        }
+      ],
+      "etapes": [
+        "Cuire les nouilles selon le paquet (4 min environ), égoutter.",
+        "Cuire le brocoli 6 min à la vapeur ou au micro-ondes.",
+        "Couper le rumsteck en fines lanières et le saisir 2 min à feu vif dans l'huile avec l'ail et le gingembre. Réserver.",
+        "Dans la même poêle, brouiller les œufs battus 1 min.",
+        "Ajouter nouilles, brocoli, bœuf et sauce soja ; faire sauter 2 min.",
+        "Répartir dans deux boîtes."
+      ],
+      "conservation": "Préparer le vendredi soir ou le samedi matin, avec un rumsteck congelé dès l'achat et décongelé au réfrigérateur la veille. 2 jours au réfrigérateur. Réchauffer 2 min au micro-ondes."
+    }
+  ],
+  "jours": [
+    {
+      "date": "2026-12-21",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "recette",
+          "recette": "poulet-paprika-butternut",
+          "portion": 1
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "recette",
+          "recette": "cabillaud-poireaux-ecrasee",
+          "portion": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "recette",
+          "recette": "cabillaud-poireaux-ecrasee",
+          "portion": 2
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "recette",
+          "recette": "dahl-lentilles-butternut",
+          "portion": 1
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "recette",
+          "recette": "poulet-paprika-butternut",
+          "portion": 2
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "recette",
+          "recette": "dahl-lentilles-butternut",
+          "portion": 2
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "recette",
+          "recette": "frittata-poireau-pommes-de-terre",
+          "portion": 1
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "restaurant",
+          "libelle": "Repas de Noël",
+          "kcal": 850
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "restaurant",
+          "libelle": "Repas de Noël",
+          "kcal": 850
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "restaurant",
+          "libelle": "Repas de Noël",
+          "kcal": 850
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "recette",
+          "recette": "boeuf-saute-nouilles-brocoli",
+          "portion": 1
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "restaurant",
+          "libelle": "Repas en famille",
+          "kcal": 850
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "repas": [
+        {
+          "creneau": "petit_dejeuner",
+          "type": "base_fixe",
+          "libelle": "Petit-déjeuner habituel",
+          "kcal": 190
+        },
+        {
+          "creneau": "midi",
+          "type": "recette",
+          "recette": "boeuf-saute-nouilles-brocoli",
+          "portion": 2
+        },
+        {
+          "creneau": "collation",
+          "type": "base_fixe",
+          "libelle": "Kiwi et Schoko-Bons",
+          "kcal": 75
+        },
+        {
+          "creneau": "soir",
+          "type": "restaurant",
+          "libelle": "Repas en famille",
+          "kcal": 850
+        }
+      ]
+    }
+  ]
+}
